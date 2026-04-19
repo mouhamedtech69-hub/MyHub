@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>NovaShowcase | متجر احترافي</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <!-- خلفية متحركة -->
+  <div class="animated-bg"></div>
+
+  <nav class="navbar glass-nav">
+    <div class="logo"><i class="fas fa-cube"></i> NovaShowcase</div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link active"><i class="fas fa-home"></i> الرئيسية</a>
+      <a href="admin.html" class="nav-link"><i class="fas fa-user-shield"></i> لوحة التحكم</a>
+      <a href="login.html" class="nav-link"><i class="fas fa-sign-in-alt"></i> دخول</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- قسم الملف الشخصي مع تأثير -->
+    <div class="glass-card profile-section fade-up">
+      <div class="profile-header">
+        <div class="profile-avatar">
+          <img id="profileImage" class="profile-pic" src="" alt="profile">
+          <div class="avatar-badge"><i class="fas fa-check-circle"></i></div>
+        </div>
+        <div class="profile-info">
+          <h1 id="profileName">جار التحميل...</h1>
+          <p id="profileDesc"></p>
+          <div id="socialLinks" class="social-icons"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- إحصائيات سريعة -->
+    <div class="stats-row" id="statsRow">
+      <div class="stat-card glass-card"><i class="fas fa-boxes"></i> <span id="productCount">0</span> <label>منتج</label></div>
+      <div class="stat-card glass-card"><i class="fas fa-newspaper"></i> <span id="postCount">0</span> <label>منشور</label></div>
+    </div>
+
+    <!-- المنتجات -->
+    <div class="section-header">
+      <h2 class="section-title"><i class="fas fa-store"></i> منتجاتنا</h2>
+      <div class="search-box"><i class="fas fa-search"></i><input type="text" id="searchProduct" placeholder="ابحث عن منتج..."></div>
+    </div>
+    <div id="productsGrid" class="products-grid">
+      <div class="spinner"></div>
+    </div>
+
+    <!-- المنشورات -->
+    <h2 class="section-title"><i class="fas fa-newspaper"></i> آخر الأخبار</h2>
+    <div id="postsFeed" class="posts-feed">
+      <div class="spinner"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 NovaShowcase | تصميم عصري بتقنية Firebase</p>
+  </footer>
+
+  <!-- مودال عام -->
+  <div id="globalModal" class="modal">
+    <div class="modal-content glass-card" id="modalContent"></div>
+  </div>
+
+  <!-- Toast notifications -->
+  <div id="toast" class="toast"></div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "firebase/app": "https://www.gstatic.com/firebasejs/10.13.0/firebase-app.js",
+        "firebase/auth": "https://www.gstatic.com/firebasejs/10.13.0/firebase-auth.js",
+        "firebase/firestore": "https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js"
+      }
+    }
+  </script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

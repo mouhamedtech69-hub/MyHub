@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول | NovaShowcase</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="login-body">
+  <div class="animated-bg"></div>
+  <div class="login-wrapper">
+    <div class="login-container glass-card fade-up">
+      <div class="login-logo"><i class="fas fa-cube"></i> NovaShowcase</div>
+      <h2>مرحباً بعودتك</h2>
+      <p>سجل الدخول إلى لوحة التحكم</p>
+      <input type="email" id="loginEmail" class="login-input" placeholder="البريد الإلكتروني" autocomplete="email">
+      <input type="password" id="loginPassword" class="login-input" placeholder="كلمة المرور" autocomplete="current-password">
+      <button id="loginBtn" class="btn btn-full"><i class="fas fa-arrow-right"></i> دخول</button>
+      <div id="loginLoading" class="spinner" style="display:none;"></div>
+      <div class="login-demo">
+        <i class="fas fa-info-circle"></i> حساب تجريبي: <strong>admin@example.com</strong> / <strong>admin123456</strong>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script type="importmap">
+    {
+      "imports": {
+        "firebase/app": "https://www.gstatic.com/firebasejs/10.13.0/firebase-app.js",
+        "firebase/auth": "https://www.gstatic.com/firebasejs/10.13.0/firebase-auth.js",
+        "firebase/firestore": "https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js"
+      }
+    }
+  </script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
